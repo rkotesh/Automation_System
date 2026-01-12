@@ -2,7 +2,7 @@
 
 A Python-based automation system designed to handle enterprise-style document workflows. It reads, classifies, summarizes, and reports on documents from multiple formats including PDF, DOCX, Excel, and Text.
 
-## 🚀 Features
+## Features
 
 - **Multi-Format Support**: Reads `.pdf`, `.docx`, `.xlsx`, and `.txt` files.
 - **Auto-Categorization**: Classifies documents into **HR**, **Finance**, **Operations**, or **Legal** using keyword rules.
@@ -11,7 +11,7 @@ A Python-based automation system designed to handle enterprise-style document wo
 - **PDF Reporting**: Produces professional PDF reports for each processed document.
 - **Logging**: Centralized logging for auditing and debugging.
 
-## 📂 Folder Structure
+## Folder Structure
 
 ```
 project/
@@ -27,7 +27,7 @@ project/
 │── requirements.txt      # Project dependencies
 ```
 
-## 🛠️ Installation
+## Installation
 
 1.  **Clone the repository**:
     ```bash
@@ -42,7 +42,7 @@ project/
     ```
     *Key libraries: `pdfplumber`, `python-docx`, `openpyxl`, `reportlab`.*
 
-## ▶️ Usage
+## Usage
 
 1.  **Prepare Input**:
     Place your documents (PDF, Word, Excel, Text) inside the `input_documents/` folder.
@@ -60,7 +60,7 @@ project/
     -   **Reports**: `output/reports/`
     -   **Logs**: `logs/process.log`
 
-## 🧩 Modules
+## Modules
 
 -   **`main.py`**: Orchestrates the entire pipeline.
 -   **`utils/file_reader.py`**: Handles reading of different file formats.
@@ -68,5 +68,5 @@ project/
 -   **`utils/report_generator.py`**: Uses `reportlab` to generate PDF reports.
 -   **`utils/logger.py`**: Configures the logging system.
 
-## 📝 License
+## License
 This project is for educational and simulation purposes.
