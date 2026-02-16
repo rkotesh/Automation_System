@@ -1,4 +1,0 @@
-Logistics & Supply Chain Manifest
-Date: 2025-04-20
-Inventory List: Widget A, Widget B
-Shipping Schedule: Weekly

@@ -1,3 +1,0 @@
-Invoice # Date Amount Description
-INV-001 2025-01-10 500 USD Consulting Payment
-INV-002 2025-01-12 150.50 EUR Tax Deduction

@@ -36,7 +36,7 @@ def create_inputs():
     c.drawString(100, 690, "Shipping Schedule: Weekly")
     c.save()
 
-    print("Dummy inputs created successfully.")
+    print("Inputs created successfully.")
 
 if __name__ == "__main__":
     create_inputs()
